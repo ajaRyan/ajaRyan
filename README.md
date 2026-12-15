@@ -1,6 +1,6 @@
 # Defrian Aidi Ansyah
 
-**Junior Software Developer** · Batam, Indonesia
+**Junior Software Developer** · Batam, Indonesia · [Portfolio](https://web.defrian.workers.dev)
 
 A vocational high school (SMK) student specializing in Computer Engineering and Networking (TKJ), winner of 1st place in the provincial-level Student Competency Competition (LKS) and recipient of a 'Medallion for Excellence' at the national-level LKS in the field of IT Software Solutions for Business. Gained internship experience as a programmer at Skynet, where I developed the 'MySkynet' customer application (using Kotlin Multiplatform). Proficient in C#, Kotlin, ASP.NET, and SQL Server. Seeking an opportunity as a Junior Software Developer.
 
@@ -26,7 +26,7 @@ A vocational high school (SMK) student specializing in Computer Engineering and 
 | **[Lapak_Digital_MobileApp](https://github.com/ajaRyan/Lapak_Digital_MobileApp)** | Mobile · `Kotlin Multiplatform` · `Compose Multiplatform` | Clean Architecture + MVI, Ktor networking, Koin DI, DataStore + Google Tink (`AES256-GCM`), unit tested (`11/11`) and verified on Android. |
 | **[Mango_MicroServices](https://github.com/ajaRyan/Mango_MicroServices)** | Backend / Web · `.NET 10 LTS` · `Ocelot` · `SQL Server` | Distributed e-commerce storefront with API Gateway, 5 isolated domain APIs, JWT/RBAC, anti-IDOR ownership checks, `/health`, `X-Correlation-Id`, and cross-service integration tests. |
 | **[Bulky_MVC](https://github.com/ajaRyan/Bulky_MVC)** | Full-Stack Web · `.NET 10 LTS` · `ASP.NET Core MVC` · `EF Core` | Book store web app using Repository & Unit of Work patterns, ASP.NET Identity role management, catalog search/category filtering, printable order invoices, and xUnit tests. |
-| **[Portofolio](https://github.com/ajaRyan/Portofolio)** | Frontend Web · `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS 4` | Static-exported bilingual (EN/ID) engineering portfolio with dark/light theme, tech filter matrix, and project case-study pages. |
+| **[Portofolio](https://github.com/ajaRyan/Portofolio)** | Frontend Web · `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS 4` | Static-exported bilingual (EN/ID) engineering portfolio with dark/light theme, tech filter matrix, and project case-study pages ([Live Site](https://web.defrian.workers.dev)). |
 | **[Fake-Money-Hunter-Project](https://github.com/ajaRyan/Fake-Money-Hunter-Project)** | Game Dev · `Unity 6` · `C#` · `URP` | Educational 2D game for spotting counterfeit Indonesian Rupiah banknotes using magnifier and UV scanner mechanics (`Final` branch contains full level scenes). |
 
 ---
@@ -48,5 +48,6 @@ A vocational high school (SMK) student specializing in Computer Engineering and 
 
 ## Connect
 
+- **Portfolio:** [web.defrian.workers.dev](https://web.defrian.workers.dev)
 - **GitHub:** [github.com/ajaRyan](https://github.com/ajaRyan)
 - **Email:** `defrian.aidi.a@gmail.com`
