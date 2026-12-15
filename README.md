@@ -34,14 +34,14 @@ A vocational high school (SMK) student specializing in Computer Engineering and 
 ## GitHub Stats
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ajaRyan&show_icons=true&theme=tokyonight&border_radius=10&count_private=true" alt="ajaRyan's GitHub Stats" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=ajaRyan&theme=tokyonight&border_radius=10" alt="ajaRyan's GitHub Streak" />
+  <a><img width="48%" src="https://github-readme-stats.vercel.app/api?username=ajaRyan&show_icons=true&theme=tokyonight&border_radius=10&count_private=true&card_width=495" alt="ajaRyan's GitHub Stats" /></a>
+  <a><img width="48%" src="https://streak-stats.demolab.com/?user=ajaRyan&theme=tokyonight&border_radius=10" alt="ajaRyan's GitHub Streak" /></a>
 </div>
 
 <br />
 
 <div align="center">
-  <img width="97%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaRyan&layout=compact&theme=tokyonight&border_radius=10&langs_count=8&card_width=780" alt="ajaRyan's Most Used Languages" />
+  <a><img width="97%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaRyan&layout=compact&theme=tokyonight&border_radius=10&langs_count=8&card_width=780" alt="ajaRyan's Most Used Languages" /></a>
 </div>
 
 ---
